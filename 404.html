@@ -4,14 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <title>Page Not Found | PixelCraftStudios</title>
-<meta name="description" content="The page you're looking for doesn't exist. Return to PixelCraftStudios and explore our small business website design services.">
+<meta name="description" content="The page you're looking for doesn't exist. Return to PixelCraftStudios to explore custom website design, global SEO, digital marketing, and mobile apps.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://pixelcraftstudios.online/404">
+<meta name="theme-color" content="#0b1628">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap"></noscript>
 <!-- Google Analytics -->
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -48,7 +51,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .logo-mark svg{width:20px;height:20px}
 .logo-text{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:rgba(255,255,255,0.85);letter-spacing:-0.01em}
 .logo-text span{color:var(--gold)}
-.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
 .nav-links a{font-size:.875rem;font-weight:500;color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s;letter-spacing:.01em}
 .nav-links a:hover{color:var(--white)}
 .nav-cta{background:var(--gold)!important;color:var(--navy)!important;padding:.55rem 1.4rem;border-radius:100px;font-size:.85rem!important;font-weight:600!important;transition:background .2s,transform .15s,box-shadow .2s!important;letter-spacing:.02em}
@@ -102,8 +105,8 @@ main{flex:1;display:flex;align-items:center;justify-content:center;padding:9rem 
 
 /* FOOTER */
 footer{background:var(--navy-mid);padding:2.5rem 6%;border-top:1px solid rgba(201,168,76,.1)}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.78rem;color:rgba(255,255,255,.25)}
-.foot-bottom span:last-child{color:rgba(201,168,76,.4)}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.78rem;color:rgba(255,255,255,.68)}
+.foot-bottom span:last-child{color:rgba(232,201,122,.85)}
 
 @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 
@@ -134,9 +137,10 @@ footer{background:var(--navy-mid);padding:2.5rem 6%;border-top:1px solid rgba(20
   <ul class="nav-links" role="list">
     <li><a href="/">Web Design</a></li>
     <li><a href="/seo-service">SEO Service</a></li>
-    <li><a href="/digital-marketing">Digital Marketing</a></li>
+    <li><a href="/digital-marketing">Marketing</a></li>
     <li><a href="/mobile-app-development">Mobile Apps</a></li>
-    <li><a href="/#pricing">Pricing</a></li>
+    <li><a href="/blog">Guides</a></li>
+    <li><a href="/about">About</a></li>
     <li><a href="/contact" class="nav-cta">Free Consultation</a></li>
   </ul>
   <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
@@ -150,7 +154,8 @@ footer{background:var(--navy-mid);padding:2.5rem 6%;border-top:1px solid rgba(20
     <li><a href="/seo-service">SEO Service</a></li>
     <li><a href="/digital-marketing">Digital Marketing</a></li>
     <li><a href="/mobile-app-development">Mobile Apps</a></li>
-    <li><a href="/#pricing">Pricing</a></li>
+    <li><a href="/blog">Guides</a></li>
+    <li><a href="/about">About Us</a></li>
   </ul>
   <a href="/contact" class="mob-cta-link">Free Consultation</a>
 </div>
@@ -180,9 +185,11 @@ footer{background:var(--navy-mid);padding:2.5rem 6%;border-top:1px solid rgba(20
       <div class="quick-label">Or browse our services</div>
       <div class="quick-grid">
         <a href="/" class="quick-link">Website Design</a>
-        <a href="/seo-service" class="quick-link">SEO Service</a>
+        <a href="/seo-service" class="quick-link">Global SEO</a>
         <a href="/digital-marketing" class="quick-link">Digital Marketing</a>
         <a href="/mobile-app-development" class="quick-link">Mobile Apps</a>
+        <a href="/blog" class="quick-link">Guides &amp; Blog</a>
+        <a href="/about" class="quick-link">About Us</a>
       </div>
     </div>
   </div>
@@ -191,8 +198,8 @@ footer{background:var(--navy-mid);padding:2.5rem 6%;border-top:1px solid rgba(20
 <!-- FOOTER -->
 <footer>
   <div class="foot-bottom">
-    <span>© 2025 PixelCraftStudios. All rights reserved.</span>
-    <span>Small Business Website Design · SEO Optimized · Fast Delivery</span>
+    <span>© 2026 PixelCraftStudios. All rights reserved.</span>
+    <span>Global Website Design · SEO Optimized · Fast Delivery</span>
   </div>
 </footer>
 

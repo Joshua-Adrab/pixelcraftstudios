@@ -1,0 +1,27 @@
+{
+  "name": "PixelCraftStudios",
+  "short_name": "PixelCraft",
+  "description": "Global custom website design, SEO, digital marketing, and mobile app development agency for growing businesses worldwide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1628",
+  "theme_color": "#0b1628",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

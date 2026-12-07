@@ -3,28 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mobile App Development for US Small Businesses | iOS & Android | PixelCraftStudios</title>
-<meta name="description" content="Affordable custom mobile app development for US small businesses. Build sleek iOS & Android apps — booking systems, portals, & business tools. Fast delivery!">
-<meta name="keywords" content="mobile app development US small business, custom iOS Android app development USA, small business mobile app agency, affordable app developer US">
+<title>iOS &amp; Android Mobile App Development | PixelCraftStudios</title>
+<meta name="description" content="Custom iOS &amp; Android mobile app development for businesses worldwide. Booking apps, client portals &amp; loyalty tools from $999 with App Store launch.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="PixelCraftStudios">
 <meta name="theme-color" content="#0b1628">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="canonical" href="https://pixelcraftstudios.online/mobile-app-development">
+<link rel="alternate" hreflang="en" href="https://pixelcraftstudios.online/mobile-app-development">
+<link rel="alternate" hreflang="x-default" href="https://pixelcraftstudios.online/mobile-app-development">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pixelcraftstudios.online/mobile-app-development">
-<meta property="og:title" content="Mobile App Development for US Small Businesses | PixelCraftStudios">
-<meta property="og:description" content="Custom iOS and Android app development tailored for US small businesses. Booking apps, client portals, and business management tools. Free consultation!">
+<meta property="og:title" content="iOS &amp; Android Mobile App Development | PixelCraftStudios">
+<meta property="og:description" content="Custom cross-platform iOS and Android mobile app development for small businesses worldwide. Booking systems, portals &amp; loyalty apps from $999.">
 <meta property="og:image" content="https://pixelcraftstudios.online/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Custom iOS and Android mobile app development by PixelCraftStudios">
 <meta property="og:site_name" content="PixelCraftStudios">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="en_CA">
+<meta property="og:locale:alternate" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mobile App Development for US Small Businesses | PixelCraftStudios">
-<meta name="twitter:description" content="Custom iOS & Android app development for US small businesses. Fast turnaround & free consultation!">
+<meta name="twitter:site" content="@PixelCraftStudios">
+<meta name="twitter:title" content="iOS &amp; Android Mobile App Development | PixelCraftStudios">
+<meta name="twitter:description" content="Custom iOS &amp; Android app development for businesses worldwide starting at $999. App Store &amp; Google Play launch included.">
 <meta name="twitter:image" content="https://pixelcraftstudios.online/og-image.png">
+<meta name="twitter:image:alt" content="Custom iOS and Android mobile app development by PixelCraftStudios">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap"></noscript>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <!-- Google Analytics -->
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -42,7 +57,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .logo-mark svg{width:20px;height:20px}
 .logo-text{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--navy);letter-spacing:-0.01em}
 .logo-text span{color:var(--gold)}
-.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
 .nav-links a{font-size:.875rem;font-weight:500;color:var(--slate);text-decoration:none;transition:color .2s}
 .nav-links a:hover{color:var(--navy)}
 .nav-cta{background:var(--navy)!important;color:var(--white)!important;padding:.55rem 1.4rem;border-radius:100px;font-size:.85rem!important;font-weight:600!important;transition:background .2s,transform .15s!important}
@@ -89,23 +104,27 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .app-nav-dot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.25)}
 .app-nav-dot.active{background:var(--gold);width:18px;border-radius:3px}
 @media(max-width:768px){.hero-visual{display:none}.hero{gap:0}}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:1.75rem;opacity:0;animation:slideUp .7s ease .1s forwards}
+.breadcrumb{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:rgba(255,255,255,.65);margin-bottom:1.25rem;list-style:none}
+.breadcrumb a{color:rgba(255,255,255,.72);text-decoration:none;transition:color .2s}
+.breadcrumb a:hover{color:var(--gold-light)}
+.breadcrumb [aria-current="page"]{color:var(--gold-light);font-weight:500}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:1.5rem}
 .eyebrow-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:breathe 2s ease-in-out infinite}
 @keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.6}}
 .eyebrow-text{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.hero h1{font-size:clamp(2.6rem,5.5vw,4.8rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;color:var(--white);margin-bottom:1.5rem;opacity:0;animation:slideUp .7s ease .2s forwards}
+.hero h1{font-size:clamp(2.6rem,5.5vw,4.8rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;color:var(--white);margin-bottom:1.5rem}
 .hero h1 .accent{color:var(--gold-light);font-style:italic}
-.hero-desc{font-size:1.1rem;font-weight:300;line-height:1.8;color:rgba(255,255,255,.65);max-width:580px;margin-bottom:2.5rem;opacity:0;animation:slideUp .7s ease .3s forwards}
-.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:4rem;opacity:0;animation:slideUp .7s ease .4s forwards}
+.hero-desc{font-size:1.1rem;font-weight:300;line-height:1.8;color:rgba(255,255,255,.78);max-width:580px;margin-bottom:2.5rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:4rem}
 .btn-gold{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);padding:.9rem 2rem;border-radius:100px;font-size:.9rem;font-weight:600;text-decoration:none;letter-spacing:.02em;transition:background .2s,transform .15s,box-shadow .2s;box-shadow:var(--shadow-gold)}
 .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
-.btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,.25);color:rgba(255,255,255,.85);padding:.9rem 2rem;border-radius:100px;font-size:.9rem;font-weight:500;text-decoration:none;transition:border-color .2s,color .2s,background .2s}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,.32);color:rgba(255,255,255,.9);padding:.9rem 2rem;border-radius:100px;font-size:.9rem;font-weight:500;text-decoration:none;transition:border-color .2s,color .2s,background .2s}
 .btn-ghost:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,.06)}
-.hero-stats{display:flex;gap:0;flex-wrap:wrap;border:1px solid rgba(201,168,76,.2);border-radius:var(--r-lg);overflow:hidden;opacity:0;animation:slideUp .7s ease .5s forwards;width:fit-content}
+.hero-stats{display:flex;gap:0;flex-wrap:wrap;border:1px solid rgba(201,168,76,.2);border-radius:var(--r-lg);overflow:hidden;width:fit-content}
 .hero-stat{padding:1.25rem 2rem;border-right:1px solid rgba(201,168,76,.15);background:rgba(255,255,255,.03)}
 .hero-stat:last-child{border-right:none}
 .stat-val{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--gold-light);letter-spacing:-.03em;line-height:1}
-.stat-label{font-size:.75rem;color:rgba(255,255,255,.7);margin-top:.3rem}
+.stat-label{font-size:.75rem;color:rgba(255,255,255,.72);margin-top:.3rem}
 .trust-strip{background:var(--gold);padding:.95rem 6%;display:flex;align-items:center;gap:2.5rem;flex-wrap:wrap}
 .trust-strip-label{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);opacity:.6}
 .trust-pill{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;color:var(--navy)}
@@ -218,16 +237,17 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .cta-btns{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;position:relative}
 footer{background:var(--navy-mid);padding:4rem 6% 2rem;border-top:1px solid rgba(201,168,76,.1)}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4rem;margin-bottom:3rem}
-.foot-brand-desc{font-size:.85rem;color:rgba(255,255,255,.65);margin-top:.85rem;line-height:1.8;max-width:260px}
-footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:1.1rem}
+.foot-brand-desc{font-size:.85rem;color:rgba(255,255,255,.72);margin-top:.85rem;line-height:1.8;max-width:280px}
+.foot-heading{font-family:'Outfit',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:1.1rem}
 footer ul{list-style:none;display:flex;flex-direction:column;gap:.65rem}
-footer li a{font-size:.875rem;color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s}
-footer li a:hover{color:var(--gold)}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.78rem;color:rgba(255,255,255,.55)}
-.foot-bottom span:last-child{color:rgba(201,168,76,.75)}
+footer li a{font-size:.875rem;color:rgba(255,255,255,.78);text-decoration:none;transition:color .2s}
+footer li a:hover{color:var(--gold-light)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.78rem;color:rgba(255,255,255,.68)}
+.foot-bottom span:last-child{color:rgba(232,201,122,.85)}
 @keyframes slideUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
 .reveal.in{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}
 .nav-hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5.5px;width:42px;height:42px;background:none;border:1.5px solid var(--border-navy);border-radius:10px;cursor:pointer;padding:0;transition:border-color .2s,background .2s;flex-shrink:0}
 .nav-hamburger:hover{border-color:var(--gold);background:rgba(201,168,76,.06)}
 .nav-hamburger span{display:block;width:18px;height:2px;background:var(--navy);border-radius:2px;transition:transform .3s,opacity .2s,width .3s}
@@ -250,15 +270,17 @@ footer li a:hover{color:var(--gold)}
 <body>
 
 <nav aria-label="Main navigation">
-  <a href="/" class="nav-logo">
+  <a href="/" class="nav-logo" aria-label="PixelCraftStudios home">
     <div class="logo-mark" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3 10L10 3L17 10L17 17L3 17Z" stroke="#c9a84c" stroke-width="1.5" fill="none"/><circle cx="10" cy="12" r="2.5" fill="#c9a84c"/></svg></div>
     <span class="logo-text">PixelCraft<span>Studios</span></span>
   </a>
   <ul class="nav-links" role="list">
     <li><a href="/">Web Design</a></li>
     <li><a href="/seo-service">SEO Service</a></li>
-    <li><a href="/digital-marketing">Digital Marketing</a></li>
-    <li><a href="/mobile-app-development" style="color:var(--navy);font-weight:600">Mobile Apps</a></li>
+    <li><a href="/digital-marketing">Marketing</a></li>
+    <li><a href="/mobile-app-development" aria-current="page" style="color:var(--navy);font-weight:600">Mobile Apps</a></li>
+    <li><a href="/blog">Guides</a></li>
+    <li><a href="/about">About</a></li>
     <li><a href="/contact" class="nav-cta">Free Consultation</a></li>
   </ul>
   <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
@@ -271,20 +293,27 @@ footer li a:hover{color:var(--gold)}
     <li><a href="/">Web Design</a></li>
     <li><a href="/seo-service">SEO Service</a></li>
     <li><a href="/digital-marketing">Digital Marketing</a></li>
-    <li><a href="/mobile-app-development" class="mob-active">Mobile Apps</a></li>
+    <li><a href="/mobile-app-development" class="mob-active" aria-current="page">Mobile Apps</a></li>
+    <li><a href="/blog">Guides</a></li>
+    <li><a href="/about">About Us</a></li>
   </ul>
   <a href="/contact" class="mob-cta-link">Free Consultation</a>
 </div>
 
 <main>
-<header class="hero" itemscope itemtype="https://schema.org/Service">
+<header class="hero">
   <div class="hero-bg-circle c1" aria-hidden="true"></div>
   <div class="hero-bg-circle c2" aria-hidden="true"></div>
   <div class="hero-bg-lines" aria-hidden="true"></div>
   <div class="hero-inner">
-    <div class="hero-eyebrow"><div class="eyebrow-dot" aria-hidden="true"></div><span class="eyebrow-text">Free App Consultation Available</span></div>
-    <h1 itemprop="name">Mobile App Development<br>for <span class="accent">Small Business</span><br>iOS &amp; Android</h1>
-    <p class="hero-desc" itemprop="description">Take your small business to the next level with a custom mobile app. Booking systems, client portals, loyalty programs, and business tools — built fast, built to perform, and built to keep your customers coming back.</p>
+    <ol class="breadcrumb" aria-label="Breadcrumb">
+      <li><a href="/">Home</a></li>
+      <li aria-hidden="true">/</li>
+      <li aria-current="page">Mobile App Development</li>
+    </ol>
+    <div class="hero-eyebrow"><div class="eyebrow-dot" aria-hidden="true"></div><span class="eyebrow-text">Global iOS &amp; Android App Agency</span></div>
+    <h1>Mobile App Development<br>for <span class="accent">Growing Businesses</span><br>iOS &amp; Android</h1>
+    <p class="hero-desc">Take your business global with a custom cross-platform mobile app. Booking systems, client portals, loyalty programs, and operational tools — built fast, published worldwide on the App Store &amp; Google Play.</p>
     <div class="hero-actions">
       <a href="/contact" class="btn-gold">Get a Free App Consultation →</a>
       <a href="#pricing" class="btn-ghost">View App Packages</a>
@@ -382,35 +411,35 @@ footer li a:hover{color:var(--gold)}
     <p class="intro-para reveal">A mobile app gives your small business a direct, always-on channel to your customers. Unlike websites, apps live on your customers' home screens — meaning <strong>your business is always one tap away</strong>. At PixelCraftStudios, we build <strong>affordable, custom mobile apps</strong> for small businesses that are fast, intuitive, and designed to drive real business outcomes. A mobile app works best when it complements a <a href="/">professionally designed, conversion-ready website</a> and a strong <a href="/digital-marketing">digital marketing strategy</a> — together they create a complete customer acquisition and retention engine.</p>
   </div>
   <div class="cards-grid">
-    <article class="card reveal" itemscope itemtype="https://schema.org/Service">
+    <article class="card reveal">
       <div class="card-icon" aria-hidden="true">📅</div>
-      <h3 itemprop="name">Booking &amp; Appointment Apps</h3>
-      <p itemprop="description">Let customers book, reschedule, and manage appointments directly from their phone — with automated reminders, calendar sync, and payment integration built in for your small business.</p>
+      <h3>Booking &amp; Appointment Apps</h3>
+      <p>Let customers book, reschedule, and manage appointments directly from their phone — with automated reminders, calendar sync, and payment integration built in for your business.</p>
     </article>
-    <article class="card reveal" itemscope itemtype="https://schema.org/Service">
+    <article class="card reveal">
       <div class="card-icon" aria-hidden="true">👤</div>
-      <h3 itemprop="name">Client Portal Apps</h3>
-      <p itemprop="description">Give your clients a branded app to access their account, documents, invoices, progress updates, and direct messaging — elevating your small business to a premium service experience.</p>
+      <h3>Client Portal Apps</h3>
+      <p>Give your clients a branded app to access their account, documents, invoices, progress updates, and direct messaging — elevating your business to a premium service experience.</p>
     </article>
-    <article class="card reveal" itemscope itemtype="https://schema.org/Service">
+    <article class="card reveal">
       <div class="card-icon" aria-hidden="true">🎁</div>
-      <h3 itemprop="name">Loyalty &amp; Rewards Apps</h3>
-      <p itemprop="description">Digital loyalty programs that reward repeat customers with points, discounts, and exclusive offers — keeping them engaged and coming back to your small business instead of a competitor.</p>
+      <h3>Loyalty &amp; Rewards Apps</h3>
+      <p>Digital loyalty programs that reward repeat customers with points, discounts, and exclusive offers — keeping them engaged and coming back to your brand instead of a competitor.</p>
     </article>
-    <article class="card reveal" itemscope itemtype="https://schema.org/Service">
+    <article class="card reveal">
       <div class="card-icon" aria-hidden="true">📋</div>
-      <h3 itemprop="name">Service &amp; Field Management Apps</h3>
-      <p itemprop="description">For tradespeople, contractors, and service providers — job scheduling, team assignment, customer communications, and invoicing all managed from one simple mobile app.</p>
+      <h3>Service &amp; Field Management Apps</h3>
+      <p>For tradespeople, contractors, and service providers — job scheduling, team assignment, customer communications, and invoicing all managed from one simple mobile app.</p>
     </article>
-    <article class="card reveal" itemscope itemtype="https://schema.org/Service">
+    <article class="card reveal">
       <div class="card-icon" aria-hidden="true">🍽️</div>
-      <h3 itemprop="name">Menu &amp; Ordering Apps</h3>
-      <p itemprop="description">Custom restaurant and café apps with digital menus, online ordering, table reservations, and push notification promotions to increase orders and repeat visits.</p>
+      <h3>Menu &amp; Ordering Apps</h3>
+      <p>Custom restaurant and café apps with digital menus, online ordering, table reservations, and push notification promotions to increase orders and repeat visits.</p>
     </article>
-    <article class="card reveal" itemscope itemtype="https://schema.org/Service">
+    <article class="card reveal">
       <div class="card-icon" aria-hidden="true">🔔</div>
-      <h3 itemprop="name">Custom Business Apps</h3>
-      <p itemprop="description">Have a unique idea for your small business? We build fully custom iOS and Android apps tailored to your specific workflow, customer journey, and business model from the ground up.</p>
+      <h3>Custom Business Apps</h3>
+      <p>Have a unique idea for your business? We build fully custom iOS and Android apps tailored to your specific workflow, multi-language reach, and business model from the ground up.</p>
     </article>
   </div>
 </section>
@@ -513,11 +542,10 @@ footer li a:hover{color:var(--gold)}
     <div class="divider reveal"></div>
   </div>
   <div class="pricing-grid">
-    <article class="p-card reveal" itemscope itemtype="https://schema.org/Offer">
-      <div class="p-name" itemprop="name">Starter App</div>
+    <article class="p-card reveal">
+      <div class="p-name">Starter App</div>
       <div class="p-sub">For simple, focused business apps</div>
-      <div class="p-price" itemprop="price"><sup>$</sup>999</div>
-      <meta itemprop="priceCurrency" content="USD">
+      <div class="p-price"><sup>$</sup>999</div>
       <hr class="p-divider">
       <ul class="p-feats">
         <li class="p-feat"><span class="p-check">✓</span> iOS &amp; Android app</li>
@@ -529,12 +557,11 @@ footer li a:hover{color:var(--gold)}
       </ul>
       <a href="/contact" class="p-cta dark">Get Started →</a>
     </article>
-    <article class="p-card featured reveal" itemscope itemtype="https://schema.org/Offer">
+    <article class="p-card featured reveal">
       <div class="p-badge">Most Popular</div>
-      <div class="p-name" itemprop="name">Business App</div>
+      <div class="p-name">Business App</div>
       <div class="p-sub">Full-featured app for growing businesses</div>
-      <div class="p-price" itemprop="price"><sup>$</sup>2,499</div>
-      <meta itemprop="priceCurrency" content="USD">
+      <div class="p-price"><sup>$</sup>2,499</div>
       <hr class="p-divider">
       <ul class="p-feats">
         <li class="p-feat"><span class="p-check">✓</span> iOS &amp; Android app</li>
@@ -548,9 +575,9 @@ footer li a:hover{color:var(--gold)}
       </ul>
       <a href="/contact" class="p-cta gold-btn">Get Started →</a>
     </article>
-    <article class="p-card reveal" itemscope itemtype="https://schema.org/Offer">
-      <div class="p-name" itemprop="name">Enterprise App</div>
-      <div class="p-sub">Complex apps &amp; custom integrations</div>
+    <article class="p-card reveal">
+      <div class="p-name">Enterprise App</div>
+      <div class="p-sub">Complex global apps &amp; custom integrations</div>
       <div class="p-price">Custom</div>
       <hr class="p-divider">
       <ul class="p-feats">
@@ -569,54 +596,39 @@ footer li a:hover{color:var(--gold)}
 <section class="section test-bg" aria-labelledby="test-heading">
   <div class="section-center">
     <div class="tag-line">Client stories</div>
-    <h2 class="section-heading reveal" id="test-heading">Small Businesses Winning<br>with Custom Mobile Apps</h2>
+    <h2 class="section-heading reveal" id="test-heading">Businesses Worldwide Winning<br>with Custom Mobile Apps</h2>
     <div class="divider reveal"></div>
   </div>
   <div class="test-grid">
-    <article class="test-card reveal" itemscope itemtype="https://schema.org/Review">
-      <span itemprop="itemReviewed" itemscope itemtype="https://schema.org/LocalBusiness"><meta itemprop="name" content="PixelCraftStudios"></span>
-      <div itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
-        <meta itemprop="ratingValue" content="5">
-        <meta itemprop="bestRating" content="5">
-        <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
-      </div>
-      <blockquote class="test-quote" itemprop="reviewBody">"Our booking app reduced no-shows by 60% thanks to automated reminders. Customers love how easy it is to book and we save hours every week on manual scheduling."</blockquote>
+    <article class="test-card reveal">
+      <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <blockquote class="test-quote">"Our booking app reduced no-shows by 60% thanks to automated reminders. Customers love how easy it is to book and we save hours every week on manual scheduling."</blockquote>
       <div class="test-footer">
         <div class="test-av" style="background:var(--gold)" aria-hidden="true">PL</div>
-        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <div class="test-name" itemprop="name">Priya Lim</div>
+        <div>
+          <div class="test-name">Priya Lim</div>
           <div class="test-role">Wellness Studio Owner</div>
         </div>
       </div>
     </article>
-    <article class="test-card reveal" itemscope itemtype="https://schema.org/Review">
-      <span itemprop="itemReviewed" itemscope itemtype="https://schema.org/LocalBusiness"><meta itemprop="name" content="PixelCraftStudios"></span>
-      <div itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
-        <meta itemprop="ratingValue" content="5">
-        <meta itemprop="bestRating" content="5">
-        <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
-      </div>
-      <blockquote class="test-quote" itemprop="reviewBody">"Our loyalty app brought back customers who hadn't visited in months. Within 6 weeks of launch, 40% of our app users had redeemed a reward and made a purchase."</blockquote>
+    <article class="test-card reveal">
+      <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <blockquote class="test-quote">"Our loyalty app brought back customers who hadn't visited in months. Within 6 weeks of launch, 40% of our app users had redeemed a reward and made a purchase."</blockquote>
       <div class="test-footer">
         <div class="test-av" style="background:var(--navy-soft)" aria-hidden="true">MK</div>
-        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <div class="test-name" itemprop="name">Marcus King</div>
+        <div>
+          <div class="test-name">Marcus King</div>
           <div class="test-role">Café Chain Owner</div>
         </div>
       </div>
     </article>
-    <article class="test-card reveal" itemscope itemtype="https://schema.org/Review">
-      <span itemprop="itemReviewed" itemscope itemtype="https://schema.org/LocalBusiness"><meta itemprop="name" content="PixelCraftStudios"></span>
-      <div itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
-        <meta itemprop="ratingValue" content="5">
-        <meta itemprop="bestRating" content="5">
-        <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
-      </div>
-      <blockquote class="test-quote" itemprop="reviewBody">"The client portal app made our consultancy look like a major firm. Clients can access their reports, send messages, and sign documents — all from the app. It's been a game changer."</blockquote>
+    <article class="test-card reveal">
+      <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <blockquote class="test-quote">"The client portal app made our consultancy look like a major firm. Clients can access their reports, send messages, and sign documents — all from the app. It's been a game changer."</blockquote>
       <div class="test-footer">
         <div class="test-av" style="background:#4a7c59" aria-hidden="true">SN</div>
-        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <div class="test-name" itemprop="name">Sarah Nguyen</div>
+        <div>
+          <div class="test-name">Sarah Nguyen</div>
           <div class="test-role">Consulting Firm Owner</div>
         </div>
       </div>
@@ -711,90 +723,106 @@ footer li a:hover{color:var(--gold)}
 </main>
 <footer>
   <div class="foot-grid">
-    <div><a href="/" class="nav-logo"><div class="logo-mark" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3 10L10 3L17 10L17 17L3 17Z" stroke="#c9a84c" stroke-width="1.5" fill="none"/><circle cx="10" cy="12" r="2.5" fill="#c9a84c"/></svg></div><span class="logo-text" style="color:rgba(255,255,255,0.85)">PixelCraft<span>Studios</span></span></a><p class="foot-brand-desc">Your trusted digital growth partner. Custom mobile apps, web design, SEO, and digital marketing for small businesses worldwide.</p></div>
-    <div><h4>Services</h4><ul><li><a href="/">Website Design</a></li><li><a href="/seo-service">SEO Service</a></li><li><a href="/digital-marketing">Digital Marketing</a></li><li><a href="/mobile-app-development">Mobile Apps</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="/about">About Us</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact Us</a></li><li><a href="/privacy-policy">Privacy Policy</a></li></ul></div>
+    <div><a href="/" class="nav-logo" aria-label="PixelCraftStudios home"><div class="logo-mark" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3 10L10 3L17 10L17 17L3 17Z" stroke="#c9a84c" stroke-width="1.5" fill="none"/><circle cx="10" cy="12" r="2.5" fill="#c9a84c"/></svg></div><span class="logo-text" style="color:rgba(255,255,255,0.92)">PixelCraft<span>Studios</span></span></a><p class="foot-brand-desc">Your global digital growth partner. Custom iOS &amp; Android apps, web design, SEO, and digital marketing worldwide.</p></div>
+    <div><p class="foot-heading">Services</p><ul><li><a href="/">Custom Website Design</a></li><li><a href="/seo-service">Global &amp; Local SEO</a></li><li><a href="/digital-marketing">Digital Marketing</a></li><li><a href="/mobile-app-development">Mobile App Development</a></li></ul></div>
+    <div><p class="foot-heading">Company</p><ul><li><a href="/about">About Us</a></li><li><a href="/blog">Guides &amp; Blog</a></li><li><a href="/contact">Contact Us</a></li><li><a href="/privacy-policy">Privacy Policy</a></li></ul></div>
   </div>
-  <div class="foot-bottom"><span>© 2025 PixelCraftStudios. All rights reserved.</span><span>Mobile App Development · iOS · Android · Small Business Apps</span></div>
+  <div class="foot-bottom"><span>© 2026 PixelCraftStudios. All rights reserved.</span><span>Global Mobile App Development · iOS · Android · Cross-Platform Apps</span></div>
 </footer>
 
-<!-- ═══ SCHEMA / STRUCTURED DATA (AI SEARCH) ═══ -->
+<!-- ═══ SCHEMA / STRUCTURED DATA (GOOGLE-COMPLIANT GLOBAL KNOWLEDGE GRAPH) ═══ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": "https://pixelcraftstudios.online/#organization",
       "name": "PixelCraftStudios",
       "url": "https://pixelcraftstudios.online/",
-      "logo": "https://pixelcraftstudios.online/favicon.svg",
-      "description": "Custom iOS and Android mobile app development for small businesses. Booking apps, client portals, loyalty programs. Packages from $999.",
-      "priceRange": "$999–$2,499+",
-      "serviceType": "Mobile App Development for Small Business",
-      "areaServed": "Worldwide",
-      "knowsAbout": ["Mobile App Development", "iOS App Development", "Android App Development", "Cross-Platform Apps", "Booking App", "Loyalty App", "Small Business Apps", "React Native"],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pixelcraftstudios.online/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://pixelcraftstudios.online/og-image.png",
+      "email": "hello@pixelcraftstudios.online",
+      "areaServed": ["Worldwide", "United States", "United Kingdom", "Canada", "Australia", "Europe"],
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "customer service",
-        "url": "https://pixelcraftstudios.online/contact"
-      },
-      "sameAs": ["https://twitter.com/PixelCraftStudios"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "3",
-        "bestRating": "5",
-        "worstRating": "1"
+        "email": "hello@pixelcraftstudios.online",
+        "url": "https://pixelcraftstudios.online/contact",
+        "availableLanguage": ["English"],
+        "areaServed": "Worldwide"
       }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pixelcraftstudios.online/#website",
+      "url": "https://pixelcraftstudios.online/",
+      "name": "PixelCraftStudios",
+      "inLanguage": "en",
+      "publisher": {"@id": "https://pixelcraftstudios.online/#organization"}
     },
     {
       "@type": "Service",
       "@id": "https://pixelcraftstudios.online/mobile-app-development#service",
-      "name": "Mobile App Development for Small Businesses",
+      "name": "Custom iOS & Android Mobile App Development",
       "serviceType": "Mobile App Development",
       "provider": {"@id": "https://pixelcraftstudios.online/#organization"},
-      "description": "Custom iOS and Android mobile app development for small businesses. Booking apps, client portals, loyalty programs, and more. Packages start at $999 with both iOS and Android included.",
+      "description": "Custom cross-platform iOS and Android mobile app development for growing businesses worldwide: booking apps, client portals, loyalty programs, and custom workflows starting at $999 USD.",
       "url": "https://pixelcraftstudios.online/mobile-app-development",
-      "areaServed": "Worldwide",
+      "areaServed": ["Worldwide", "United States", "United Kingdom", "Canada", "Australia", "Europe"],
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "Small Business Owners"
+        "audienceType": "Small Businesses, Startups, and Growing Brands Worldwide"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Small Business App Packages",
+        "name": "Mobile App Development Packages",
         "itemListElement": [
           {
             "@type": "Offer",
-            "name": "Starter App",
+            "name": "Starter App Package",
+            "description": "Up to 5 screens, iOS and Android, custom UI design, push notifications, App Store & Google Play submission, 30-day support",
             "price": "999",
             "priceCurrency": "USD",
-            "description": "Up to 5 screens, iOS and Android, custom design, App Store & Google Play submission",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "url": "https://pixelcraftstudios.online/mobile-app-development#pricing"
           },
           {
             "@type": "Offer",
-            "name": "Business App",
+            "name": "Business App Package",
+            "description": "Up to 15 screens, user accounts, booking or payment integration, admin dashboard, push notifications, iOS and Android launch",
             "price": "2499",
             "priceCurrency": "USD",
-            "description": "User accounts, booking or payment integration, admin dashboard, push notifications, iOS and Android",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "url": "https://pixelcraftstudios.online/mobile-app-development#pricing"
           }
         ]
       }
     },
     {
       "@type": ["WebPage", "FAQPage"],
-      "@id": "https://pixelcraftstudios.online/mobile-app-development",
+      "@id": "https://pixelcraftstudios.online/mobile-app-development#webpage",
       "url": "https://pixelcraftstudios.online/mobile-app-development",
-      "name": "Mobile App Development for Small Business | iOS & Android | PixelCraftStudios",
-      "description": "Custom iOS and Android mobile app development for small businesses. Booking apps, client portals, loyalty programs. Packages from $999.",
-      "isPartOf": {"@id": "https://pixelcraftstudios.online/#organization"},
+      "name": "iOS & Android Mobile App Development | PixelCraftStudios",
+      "description": "Custom iOS & Android mobile app development for businesses worldwide. Booking apps, client portals & loyalty tools from $999 with App Store launch.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-08",
+      "isPartOf": {"@id": "https://pixelcraftstudios.online/#website"},
       "about": {"@id": "https://pixelcraftstudios.online/mobile-app-development#service"},
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pixelcraftstudios.online/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2"]
+        "cssSelector": ["h1", ".hero-desc"]
       },
       "breadcrumb": {
         "@type": "BreadcrumbList",
