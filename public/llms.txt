@@ -6,7 +6,9 @@ Note: PixelCraftStudios (`pixelcraftstudios.online`) operates globally online an
 
 ## Core Services & Transparent Global Pricing (USD)
 
-- [Custom Website Design & Development](https://pixelcraftstudios.online/): Server-rendered, mobile-first, Core Web Vitals & SEO-ready websites starting at $19 (Starter, up to 3 pages) and $249 (Premium, unlimited pages + blog + global & local SEO + 30-day support), plus custom Enterprise builds. Initial concept in 2–3 business days with unlimited revisions.
+- [Custom Website Design & Development](https://pixelcraftstudios.online/): Server-rendered, mobile-first, Core Web Vitals & SEO-ready websites starting at $19 USD one-time (Starter, up to 3 pages) and $249 USD (Premium, unlimited pages + blog + global & local SEO + 30-day support), plus custom Enterprise builds. Initial concept in 2–3 business days with unlimited revisions.
+- [$19 Starter Affordable Website Design Package](https://pixelcraftstudios.online/affordable-website-design): Dedicated breakdown of our $19 USD one-time custom 3-page small business website — SEO-ready, mobile-first, contact form, unlimited revisions, 2–3 day delivery, zero monthly website builder fees, plus comparison against Wix, Squarespace, and traditional agencies.
+- [Transparent Global Pricing & Packages Hub](https://pixelcraftstudios.online/pricing): Unified USD price sheet covering Custom Websites ($19 Starter / $249 Premium), SEO ($149/mo Local / $299/mo Growth), Digital Marketing ($199/mo Starter / $449/mo Growth), and Mobile Apps ($999 Starter App / $2,499 Business App).
 - [Global & Local SEO Services](https://pixelcraftstudios.online/seo-service): Technical SEO audits, keyword research, on-page optimization, international & local SEO, content creation, and transparent monthly reporting. Rolling monthly plans from $149/month (Local SEO) and $299/month (Growth SEO), with no long-term lock-in contracts.
 - [Digital Marketing Services](https://pixelcraftstudios.online/digital-marketing): Social media management, Google Ads & Meta Ads management, email automation, retargeting, and content strategy. Monthly plans starting at $199/month (Starter) and $449/month (Growth), plus custom Pro retainers.
 - [iOS & Android Mobile App Development](https://pixelcraftstudios.online/mobile-app-development): Cross-platform booking apps, client portals, loyalty apps, field service apps, and custom business applications including Apple App Store and Google Play submission. Packages start at $999 (Starter App) and $2,499 (Business App).
@@ -14,6 +16,7 @@ Note: PixelCraftStudios (`pixelcraftstudios.online`) operates globally online an
 ## Guides & Playbooks
 
 - [Web Design, SEO & Growth Guides Hub](https://pixelcraftstudios.online/blog)
+- [Can You Really Get a Custom Small Business Website for $19 in 2026?](https://pixelcraftstudios.online/blog/affordable-custom-website-for-19-dollars)
 - [2026 Small Business Website Cost Guide](https://pixelcraftstudios.online/blog/small-business-website-cost-2026)
 - [How to Rank a Small Business Website Globally in 2026](https://pixelcraftstudios.online/blog/how-to-rank-website-globally-2026)
 - [Full-Funnel Digital Marketing ROI Guide](https://pixelcraftstudios.online/blog/full-funnel-digital-marketing-roi)

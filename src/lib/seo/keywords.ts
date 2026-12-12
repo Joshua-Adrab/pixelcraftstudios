@@ -9,6 +9,26 @@ export const KEYWORD_CLUSTERS = {
       "small business website redesign",
     ],
   },
+  affordableWebsite: {
+    primary: "affordable website design from $19",
+    secondary: [
+      "$19 custom website design",
+      "cheap custom website for small business",
+      "one-time payment website design",
+      "website design under $50",
+      "affordable small business web design",
+    ],
+  },
+  pricing: {
+    primary: "small business website design pricing",
+    secondary: [
+      "affordable website design packages",
+      "custom website pricing USD",
+      "small business SEO pricing",
+      "digital marketing agency packages",
+      "mobile app development cost",
+    ],
+  },
   seo: {
     primary: "global and local SEO services",
     secondary: [

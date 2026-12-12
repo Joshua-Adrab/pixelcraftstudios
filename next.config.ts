@@ -59,6 +59,22 @@ const nextConfig: NextConfig = {
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/web-development", destination: "/", permanent: true },
       { source: "/web-design", destination: "/", permanent: true },
+      {
+        source: "/19-dollar-website",
+        destination: "/affordable-website-design",
+        permanent: true,
+      },
+      {
+        source: "/starter-website",
+        destination: "/affordable-website-design",
+        permanent: true,
+      },
+      {
+        source: "/cheap-website-design",
+        destination: "/affordable-website-design",
+        permanent: true,
+      },
+      { source: "/packages", destination: "/pricing", permanent: true },
       { source: "/seo", destination: "/seo-service", permanent: true },
       { source: "/seo-service.html", destination: "/seo-service", permanent: true },
       {

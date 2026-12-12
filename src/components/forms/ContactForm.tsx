@@ -1,11 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
+import { SITE_CONFIG } from "@/config/site";
 import {
   BUDGET_OPTIONS,
   contactSchema,
+  PLAN_PRESETS,
   SERVICE_OPTIONS,
   type ContactFormValues,
 } from "@/lib/validation/contact";
@@ -17,13 +21,27 @@ declare global {
 }
 
 export function ContactForm() {
+  const searchParams = useSearchParams();
+  const planParam = searchParams.get("plan");
+  const hcaptchaRef = useRef<HCaptcha | null>(null);
   const [submitted, setSubmitted] = useState(false);
   const [serverError, setServerError] = useState<string | null>(null);
+  const [captchaError, setCaptchaError] = useState<string | null>(null);
+  const [captchaResetCount, setCaptchaResetCount] = useState(0);
+  const [dismissedPlanParam, setDismissedPlanParam] = useState<string | null>(
+    null,
+  );
+
+  const activePlan =
+    planParam && planParam !== dismissedPlanParam
+      ? (PLAN_PRESETS[planParam] ?? null)
+      : null;
 
   const {
     register,
     handleSubmit,
     reset,
+    setValue,
     formState: { errors, isSubmitting },
   } = useForm<ContactFormValues>({
     resolver: zodResolver(contactSchema),
@@ -32,17 +50,43 @@ export function ContactForm() {
       email: "",
       phone: "",
       businessName: "",
-      service: undefined,
-      budget: "",
+      service: activePlan?.service,
+      budget: activePlan?.budget ?? "",
+      plan: activePlan?.label ?? "",
       message: "",
+      hCaptchaResponse: "",
       botcheck: "",
     },
   });
 
+  useEffect(() => {
+    if (!activePlan) return;
+    setValue("service", activePlan.service, { shouldValidate: true });
+    setValue("budget", activePlan.budget);
+    setValue("plan", activePlan.label);
+  }, [activePlan, setValue]);
+
+  useEffect(() => {
+    if (captchaResetCount === 0) return;
+    hcaptchaRef.current?.resetCaptcha();
+  }, [captchaResetCount]);
+
+  const clearSelectedPlan = () => {
+    setDismissedPlanParam(planParam);
+    setValue("plan", "");
+  };
+
+  const resetCaptcha = () => {
+    setValue("hCaptchaResponse", "");
+    setCaptchaResetCount((c) => c + 1);
+  };
+
   const onSubmit = async (values: ContactFormValues) => {
     setServerError(null);
+    setCaptchaError(null);
     try {
-      const response = await fetch("/api/contact", {
+      // 1. Server-side validation, IP rate-limiting & honeypot screening
+      const apiResponse = await fetch("/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -51,25 +95,79 @@ export function ContactForm() {
         body: JSON.stringify(values),
       });
 
-      const data = (await response.json()) as {
+      const apiData = (await apiResponse.json()) as {
         success?: boolean;
+        skipUpstream?: boolean;
         message?: string;
       };
 
-      if (!response.ok || !data.success) {
+      if (!apiResponse.ok || !apiData.success) {
+        resetCaptcha();
         throw new Error(
-          data.message || "Something went wrong. Please try again.",
+          apiData.message || "Something went wrong. Please try again.",
         );
+      }
+
+      // 2. Client-side submission to Web3Forms with hCaptcha token verification
+      if (!apiData.skipUpstream) {
+        const subjectTag = values.plan ? values.plan : values.service;
+        const w3Response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            access_key: SITE_CONFIG.web3formsAccessKey,
+            "h-captcha-response": values.hCaptchaResponse,
+            subject: `New consultation request (${subjectTag}) — PixelCraftStudios`,
+            from_name: "PixelCraftStudios Website",
+            name: values.name,
+            email: values.email,
+            phone: values.phone || "Not provided",
+            business_name: values.businessName || "Not provided",
+            service: values.service,
+            selected_plan: values.plan || "Not specified",
+            budget: values.budget || "Not specified",
+            message: values.message,
+          }),
+        });
+
+        const w3Data = (await w3Response.json()) as {
+          success?: boolean;
+          message?: string;
+        };
+
+        if (!w3Response.ok || !w3Data.success) {
+          resetCaptcha();
+          throw new Error(
+            w3Data.message ||
+              "Unable to submit your request right now. Please complete hCaptcha and try again.",
+          );
+        }
       }
 
       if (typeof window !== "undefined" && typeof window.gtag === "function") {
         window.gtag("event", "generate_lead", {
           event_category: "contact",
-          event_label: values.service,
+          event_label: values.plan || values.service,
         });
       }
 
-      reset();
+      resetCaptcha();
+      reset({
+        name: "",
+        email: "",
+        phone: "",
+        businessName: "",
+        service: undefined,
+        budget: "",
+        plan: "",
+        message: "",
+        hCaptchaResponse: "",
+        botcheck: "",
+      });
+      setDismissedPlanParam(planParam);
       setSubmitted(true);
     } catch (err) {
       setServerError(
@@ -122,7 +220,7 @@ export function ContactForm() {
         style={{
           fontSize: "0.86rem",
           color: "var(--slate)",
-          marginBottom: "2rem",
+          marginBottom: activePlan ? "1.25rem" : "2rem",
           lineHeight: 1.6,
         }}
       >
@@ -130,7 +228,49 @@ export function ContactForm() {
         with a free, tailored plan.
       </p>
 
+      {activePlan && (
+        <div
+          role="status"
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: "0.75rem",
+            padding: "0.8rem 1rem",
+            marginBottom: "1.5rem",
+            background: "rgba(201, 168, 76, 0.12)",
+            border: "1px solid rgba(201, 168, 76, 0.45)",
+            borderRadius: "var(--r-md)",
+            fontSize: "0.84rem",
+            color: "var(--navy)",
+          }}
+        >
+          <span>
+            <strong>Selected Package:</strong> {activePlan.label}
+          </span>
+          <button
+            type="button"
+            onClick={clearSelectedPlan}
+            aria-label="Clear selected package"
+            style={{
+              background: "none",
+              border: "none",
+              color: "var(--slate)",
+              cursor: "pointer",
+              fontSize: "1rem",
+              fontWeight: 700,
+              lineHeight: 1,
+              padding: "0.15rem 0.35rem",
+            }}
+          >
+            ×
+          </button>
+        </div>
+      )}
+
       <form onSubmit={handleSubmit(onSubmit)} noValidate>
+        <input type="hidden" {...register("plan")} />
+        <input type="hidden" {...register("hCaptchaResponse")} />
         {/* Honeypot anti-spam trap */}
         <input
           type="text"
@@ -252,7 +392,10 @@ export function ContactForm() {
           <textarea
             id="message"
             rows={5}
-            placeholder="What does your business do? What are your goals? Any details about what you need…"
+            placeholder={
+              activePlan?.placeholder ??
+              "What does your business do? What are your goals? Any details about what you need…"
+            }
             aria-invalid={Boolean(errors.message)}
             {...register("message")}
           />
@@ -263,8 +406,45 @@ export function ContactForm() {
           )}
         </div>
 
+        <div className="form-group">
+          <div style={{ overflowX: "auto", paddingTop: "0.25rem" }}>
+            <HCaptcha
+              ref={hcaptchaRef}
+              sitekey={SITE_CONFIG.hcaptchaSitekey}
+              reCaptchaCompat={false}
+              theme="light"
+              onVerify={(token) => {
+                setCaptchaError(null);
+                setValue("hCaptchaResponse", token, { shouldValidate: true });
+              }}
+              onExpire={() => {
+                setValue("hCaptchaResponse", "", { shouldValidate: true });
+                setCaptchaError(
+                  "Verification expired. Please check the hCaptcha box again.",
+                );
+              }}
+              onChalExpired={() => {
+                setValue("hCaptchaResponse", "", { shouldValidate: true });
+              }}
+              onError={() => {
+                setValue("hCaptchaResponse", "", { shouldValidate: true });
+                setCaptchaError(
+                  "hCaptcha could not load. Please disable ad blockers or refresh the page.",
+                );
+              }}
+            />
+          </div>
+          {(captchaError || errors.hCaptchaResponse) && (
+            <span role="alert" style={{ fontSize: "0.78rem", color: "#b42318" }}>
+              {captchaError ?? errors.hCaptchaResponse?.message}
+            </span>
+          )}
+        </div>
+
         <button type="submit" className="form-submit" disabled={isSubmitting}>
-          {isSubmitting ? "Sending…" : "Send My Free Consultation Request →"}
+          {isSubmitting
+            ? "Sending…"
+            : (activePlan?.ctaLabel ?? "Send My Free Consultation Request →")}
         </button>
 
         <p

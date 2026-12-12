@@ -312,11 +312,11 @@ export default function MobileAppDevelopmentPage() {
         items={[
           {
             icon: "🖥️",
-            title: "Custom Website Design",
+            title: "$19 Starter Custom Website",
             description:
-              "Your app needs a strong web presence to back it up. We build fast, conversion-focused websites that turn visitors into customers.",
-            href: "/",
-            ctaLabel: "Explore Web Design →",
+              "Every app needs a high-speed marketing site to back it up. Launch a custom-coded, SEO-ready business website starting at $19 USD one-time.",
+            href: "/affordable-website-design",
+            ctaLabel: "See $19 Website Package →",
           },
           {
             icon: "🔍",

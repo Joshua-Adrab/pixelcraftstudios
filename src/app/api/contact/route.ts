@@ -35,6 +35,18 @@ export async function POST(request: Request) {
     }
 
     const body: unknown = await request.json();
+
+    // Silent honeypot success response so bots don't retry or hit Web3Forms
+    if (
+      body &&
+      typeof body === "object" &&
+      "botcheck" in body &&
+      typeof (body as { botcheck?: unknown }).botcheck === "string" &&
+      (body as { botcheck: string }).botcheck.trim().length > 0
+    ) {
+      return NextResponse.json({ success: true, skipUpstream: true });
+    }
+
     const parsed = contactSchema.safeParse(body);
 
     if (!parsed.success) {
@@ -46,63 +58,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const { botcheck, name, email, phone, businessName, service, budget, message } =
-      parsed.data;
-
-    // Silent honeypot success response so bots don't retry
-    if (botcheck && botcheck.length > 0) {
-      return NextResponse.json({ success: true });
-    }
-
-    const accessKey = process.env.WEB3FORMS_ACCESS_KEY;
-    if (!accessKey) {
-      return NextResponse.json(
-        {
-          success: false,
-          message:
-            "Contact form service is not configured yet. Please email hello@pixelcraftstudios.online directly.",
-        },
-        { status: 503 },
-      );
-    }
-
-    const upstream = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify({
-        access_key: accessKey,
-        subject: `New consultation request (${service}) — PixelCraftStudios`,
-        from_name: "PixelCraftStudios Website",
-        name,
-        email,
-        phone: phone || "Not provided",
-        business_name: businessName || "Not provided",
-        service,
-        budget: budget || "Not specified",
-        message,
-      }),
-    });
-
-    const result = (await upstream.json()) as {
-      success?: boolean;
-      message?: string;
-    };
-
-    if (!upstream.ok || !result.success) {
-      return NextResponse.json(
-        {
-          success: false,
-          message:
-            result.message || "Unable to send your request right now. Please try again.",
-        },
-        { status: 502 },
-      );
-    }
-
-    return NextResponse.json({ success: true });
+    return NextResponse.json({ success: true, validated: true });
   } catch {
     return NextResponse.json(
       { success: false, message: "Invalid request payload. Please try again." },

@@ -5,6 +5,8 @@ import { getCanonicalUrl } from "@/lib/seo/canonical";
 
 const CORE_ROUTES = [
   "/",
+  "/affordable-website-design",
+  "/pricing",
   "/seo-service",
   "/digital-marketing",
   "/mobile-app-development",

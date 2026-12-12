@@ -30,11 +30,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "Custom Website Design Agency Worldwide | PixelCraftStudios",
+    default: "Custom Website Design From $19 | PixelCraftStudios",
     template: "%s | PixelCraftStudios",
   },
   description:
-    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
+    "Affordable custom website design from $19 USD for small businesses worldwide. Up to 3 pages, mobile-first, SEO-ready, unlimited revisions & 2–3 day delivery.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

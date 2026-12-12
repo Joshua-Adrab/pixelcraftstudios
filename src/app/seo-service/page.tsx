@@ -301,11 +301,11 @@ export default function SeoServicePage() {
         items={[
           {
             icon: "🌐",
-            title: "Custom Website Design",
+            title: "Custom Website Design ($19+)",
             description:
-              "SEO starts with a fast, technically optimized website. Our custom website design ensures your site is built to rank from day one.",
-            href: "/",
-            ctaLabel: "Explore web design →",
+              "SEO starts with a fast, technically optimized website. Launch a custom-coded Starter site from $19 USD one-time or explore unlimited-page plans.",
+            href: "/affordable-website-design",
+            ctaLabel: "See $19 website package →",
           },
           {
             icon: "📣",

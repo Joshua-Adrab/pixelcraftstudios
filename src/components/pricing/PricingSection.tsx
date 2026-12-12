@@ -3,6 +3,7 @@ import type { PricingTier } from "@/types/content";
 
 interface PricingSectionProps {
   id?: string;
+  headingId?: string;
   background?: "white" | "cream";
   tagLine: string;
   heading: React.ReactNode;
@@ -12,21 +13,24 @@ interface PricingSectionProps {
 
 export function PricingSection({
   id = "pricing",
+  headingId,
   background = "white",
   tagLine,
   heading,
   subtitle,
   tiers,
 }: PricingSectionProps) {
+  const resolvedHeadingId = headingId ?? `${id}-heading`;
+
   return (
     <section
       id={id}
       className={`section ${background === "white" ? "pricing-bg-white" : "pricing-bg-cream"}`}
-      aria-labelledby="pricing-heading"
+      aria-labelledby={resolvedHeadingId}
     >
       <div className="section-center">
         <div className="tag-line">{tagLine}</div>
-        <h2 className="section-heading" id="pricing-heading">
+        <h2 className="section-heading" id={resolvedHeadingId}>
           {heading}
         </h2>
         <p className="section-sub">{subtitle}</p>
@@ -46,8 +50,10 @@ export function PricingSection({
                 <>
                   <sup>$</sup>
                   {tier.priceDisplay}
-                  {tier.billingCycle === "monthly" && (
+                  {tier.billingCycle === "monthly" ? (
                     <span className="p-period">/mo</span>
+                  ) : (
+                    <span className="p-period"> USD</span>
                   )}
                 </>
               ) : (

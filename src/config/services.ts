@@ -151,26 +151,27 @@ export const HOME_FEATURES: ServiceFeatureCard[] = [
 export const HOME_PRICING: PricingTier[] = [
   {
     name: "Starter",
-    subtitle: "Perfect for new small businesses",
+    subtitle: "Perfect for new small businesses · One-time payment",
     priceDisplay: "19",
     priceNumeric: "19",
     billingCycle: "once",
+    badge: "Best Value · One-Time",
     schemaDescription:
-      "Custom website up to 3 pages, SEO optimized, mobile-friendly, unlimited revisions, 2–3 day fast delivery",
+      "Affordable custom website up to 3 pages for $19 USD one-time — SEO optimized, mobile-first, contact form, unlimited revisions, 2–3 day fast delivery, no monthly builder fees",
     features: [
       "Custom small business website design (up to 3 pages)",
-      "SEO optimized page structure",
+      "SEO optimized page structure & clean metadata",
       "Mobile-friendly responsive design",
       "Contact form & social media links",
-      "Unlimited revisions",
-      "2–3 day fast delivery",
+      "Unlimited revisions until 100% satisfied",
+      "2–3 day fast delivery · Zero monthly fees",
     ],
-    ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaLabel: "Start for $19 →",
+    ctaHref: "/contact?plan=starter-19",
   },
   {
     name: "Premium",
-    subtitle: "Full website for growing businesses",
+    subtitle: "Full website for growing businesses · One-time",
     priceDisplay: "249",
     priceNumeric: "249",
     billingCycle: "once",
@@ -188,7 +189,7 @@ export const HOME_PRICING: PricingTier[] = [
       "30-day post-launch support",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=premium-249",
   },
   {
     name: "Enterprise",
@@ -203,7 +204,7 @@ export const HOME_PRICING: PricingTier[] = [
       "Dedicated account manager",
     ],
     ctaLabel: "Get a Quote →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=enterprise",
   },
 ];
 
@@ -438,7 +439,7 @@ export const SEO_PRICING: PricingTier[] = [
       "Monthly ranking report",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=seo-local",
   },
   {
     name: "Growth SEO",
@@ -460,7 +461,7 @@ export const SEO_PRICING: PricingTier[] = [
       "Detailed monthly report",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=seo-growth",
   },
   {
     name: "Authority SEO",
@@ -475,7 +476,7 @@ export const SEO_PRICING: PricingTier[] = [
       "Weekly performance updates",
     ],
     ctaLabel: "Get a Quote →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=seo-authority",
   },
 ];
 
@@ -660,7 +661,7 @@ export const MARKETING_PRICING: PricingTier[] = [
       "Brand voice & content strategy",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=marketing-starter",
   },
   {
     name: "Growth",
@@ -682,7 +683,7 @@ export const MARKETING_PRICING: PricingTier[] = [
       "Detailed monthly ROI report",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=marketing-growth",
   },
   {
     name: "Pro",
@@ -697,7 +698,7 @@ export const MARKETING_PRICING: PricingTier[] = [
       "Weekly strategy calls",
     ],
     ctaLabel: "Get a Quote →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=marketing-pro",
   },
 ];
 
@@ -878,7 +879,7 @@ export const MOBILE_PRICING: PricingTier[] = [
       "30-day post-launch support",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=app-starter",
   },
   {
     name: "Business App",
@@ -901,7 +902,7 @@ export const MOBILE_PRICING: PricingTier[] = [
       "30-day post-launch support",
     ],
     ctaLabel: "Get Started →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=app-business",
   },
   {
     name: "Enterprise App",
@@ -916,7 +917,7 @@ export const MOBILE_PRICING: PricingTier[] = [
       "Ongoing maintenance plan",
     ],
     ctaLabel: "Get a Quote →",
-    ctaHref: "/contact",
+    ctaHref: "/contact?plan=app-enterprise",
   },
 ];
 
@@ -967,5 +968,216 @@ export const MOBILE_FAQS: FaqItem[] = [
     question: "Do I need a mobile app if I already have a website?",
     answer:
       "A website and a mobile app serve different purposes. Your website handles discoverability and first impressions. A mobile app provides a direct, ongoing relationship with existing customers — with push notifications, offline access, faster performance, and a home screen presence that keeps your small business top of mind daily.",
+  },
+];
+
+/* ═══════════════════════════════════════════════════
+   AFFORDABLE $19 WEBSITE PAGE (/affordable-website-design)
+   ═══════════════════════════════════════════════════ */
+
+export const AFFORDABLE_TRUST_HIGHLIGHTS = [
+  "$19 USD One-Time",
+  "Up to 3 Custom Pages",
+  "Zero Monthly Builder Fees",
+  "SEO-Ready & Mobile-First",
+  "Unlimited Revisions",
+] as const;
+
+export const AFFORDABLE_INCLUDED: ServiceFeatureCard[] = [
+  {
+    icon: "🎨",
+    title: "Up to 3 Custom-Designed Pages",
+    description:
+      "Typically Home, Services/About, and Contact — styled specifically to your brand colors, fonts, logo, and business positioning. No generic drag-and-drop themes.",
+  },
+  {
+    icon: "🔍",
+    title: "Technical & On-Page SEO Built In",
+    description:
+      "Clean semantic HTML (H1–H3), unique title tags and meta descriptions, descriptive image alt text, Open Graph tags, and crawlable structure ready for Google Search.",
+  },
+  {
+    icon: "📱",
+    title: "Mobile-First Responsive Layout",
+    description:
+      "Engineered to load smoothly and convert visitors on iPhones, Android smartphones, tablets, and desktop screens worldwide.",
+  },
+  {
+    icon: "📩",
+    title: "Lead Capture Form & Social Links",
+    description:
+      "Working contact inquiry form delivered straight to your inbox, paired with clickable email, phone, WhatsApp, or social profile links to capture leads from day one.",
+  },
+  {
+    icon: "⚡",
+    title: "Fast-Loading Clean Code",
+    description:
+      "Built without bloated WordPress plugins or heavy Wix scripts — giving your business sub-2-second load times and strong Core Web Vitals out of the box.",
+  },
+  {
+    icon: "♾️",
+    title: "Unlimited Revisions & 2–3 Day Delivery",
+    description:
+      "Receive your first custom website preview within 48–72 hours. Request any layout, text, or color refinements with zero extra revision fees until you approve.",
+  },
+];
+
+export const AFFORDABLE_TRANSPARENCY: ServiceFeatureCard[] = [
+  {
+    icon: "⚙️",
+    title: "Engineered Modular Architecture",
+    description:
+      "Traditional agencies bill $2,000+ because they reinvent basic layouts from scratch or maintain bloated WordPress stacks. We build on clean, proven, lightning-fast code components customized to your brand.",
+  },
+  {
+    icon: "🌍",
+    title: "100% Remote Global Efficiency",
+    description:
+      "No downtown agency offices or layers of sales reps. You collaborate directly with the designers and engineers building your site, keeping costs radically accessible worldwide.",
+  },
+  {
+    icon: "🤝",
+    title: "A Risk-Free Introduction to Our Craft",
+    description:
+      "The $19 Starter package lets entrepreneurs experience PixelCraftStudios quality upfront. Many clients return as their business grows for unlimited-page Premium sites ($249), SEO ($149/mo), or digital marketing.",
+  },
+  {
+    icon: "🔓",
+    title: "100% Ownership — Zero Subscription Trap",
+    description:
+      "Wix and Squarespace lock you into $200–$600/year forever. With PixelCraftStudios, you pay $19 USD once, own your website code outright, and can host it on modern global edge platforms with free tiers.",
+  },
+];
+
+export const AFFORDABLE_PROCESS: ProcessStep[] = [
+  {
+    number: "01",
+    icon: "📝",
+    title: "Send Your 5-Minute Brief",
+    description:
+      "Tell us your business name, what you sell, preferred colors, and the 3 pages you want. No complex paperwork or lengthy discovery calls required.",
+  },
+  {
+    number: "02",
+    icon: "🖥️",
+    title: "Preview in 2–3 Business Days",
+    description:
+      "We design and code your custom responsive website and send a live preview link. Ask for any adjustments — unlimited revisions are included at no extra cost.",
+  },
+  {
+    number: "03",
+    icon: "🚀",
+    title: "Launch Live Worldwide",
+    description:
+      "Once approved, we deliver your SEO-ready website files or help deploy them live to your domain so you can start attracting Google traffic and client inquiries immediately.",
+  },
+];
+
+export const AFFORDABLE_IDEAL_FOR: ServiceFeatureCard[] = [
+  {
+    icon: "🚀",
+    title: "New Small Businesses",
+    description:
+      "Establish instant online credibility on day one without burning your startup capital on agency retainers.",
+  },
+  {
+    icon: "💼",
+    title: "Freelancers & Consultants",
+    description:
+      "Showcase your services, bio, and inquiry form cleanly so prospects trust you enough to book a call.",
+  },
+  {
+    icon: "🔧",
+    title: "Local Service Trades",
+    description:
+      "Plumbers, cleaners, tutors, landscapers, and contractors who need a fast website that turns Google searches into inquiries.",
+  },
+  {
+    icon: "☕",
+    title: "Cafés & Local Shops",
+    description:
+      "Display your menu, opening hours, location, and contact details without paying monthly website builder fees.",
+  },
+  {
+    icon: "💡",
+    title: "Startups Testing an MVP",
+    description:
+      "Validate a new product, offer, or market worldwide with a crisp landing page in under 72 hours for $19.",
+  },
+  {
+    icon: "📲",
+    title: "Social-Only Brands",
+    description:
+      "Move beyond Instagram or Facebook DMs with an owned website you control and can rank on Google Search.",
+  },
+];
+
+export const AFFORDABLE_FAQS: FaqItem[] = [
+  {
+    question: "Is the $19 Starter website really a one-time payment with no hidden fees?",
+    answer:
+      "Yes. You pay $19 USD once for custom design and development of up to 3 responsive, SEO-ready pages with unlimited revisions. PixelCraftStudios charges zero monthly platform fees, zero lock-in subscriptions, and zero surprise revision fees.",
+  },
+  {
+    question: "What exactly is included in the $19 Starter website package?",
+    answer:
+      "The $19 Starter package includes up to 3 custom-designed pages (such as Home, About/Services, and Contact), mobile-first responsive layout, on-page SEO structure (unique title tags, meta descriptions, semantic H1–H3 headings, and image alt tags), a working contact form, social media links, unlimited revisions, and 2–3 business day delivery.",
+  },
+  {
+    question: "Do I need to pay extra for a domain name and hosting?",
+    answer:
+      "You own your domain name directly (typically $10–$12/year from registrars like Cloudflare, Porkbun, or Namecheap — never marked up by us). Because we deliver clean, lightweight static/modern code rather than bloated CMS installations, you can host your Starter site on generous free tiers from Vercel, Netlify, or Cloudflare Pages for $0/month.",
+  },
+  {
+    question: "How is PixelCraftStudios able to offer a custom website for $19 USD?",
+    answer:
+      "We combine streamlined, component-driven web engineering with a 100% remote studio model — eliminating traditional agency overhead. Offering an accessible $19 Starter package also allows small businesses worldwide to test our craftsmanship risk-free before upgrading later to our $249 Premium package, monthly SEO, or digital marketing.",
+  },
+  {
+    question: "Will my $19 website actually be SEO-friendly and rank on Google?",
+    answer:
+      "Yes. Unlike cheap drag-and-drop pages full of messy scripts, your $19 Starter website is coded with clean semantic HTML, fast mobile load speeds, proper heading hierarchy, optimized title/meta tags, and crawlable links — giving Google everything it needs to index and evaluate your business from day one.",
+  },
+  {
+    question: "How fast will I receive my $19 website?",
+    answer:
+      "You receive your initial custom design preview within 2–3 business days after submitting your business details, logo (if you have one), and text/service summary. Unlimited revisions are completed promptly until you approve launch.",
+  },
+  {
+    question: "Can I upgrade to more pages, a blog, or monthly SEO later?",
+    answer:
+      "Absolutely. Because your Starter site is built on clean, scalable architecture, you can seamlessly expand into our $249 Premium Website (unlimited pages, blog setup, local/global SEO setup, and 30-day support) or add monthly SEO ($149/mo) whenever your business is ready.",
+  },
+];
+
+/* ═══════════════════════════════════════════════════
+   PRICING HUB FAQS (/pricing)
+   ═══════════════════════════════════════════════════ */
+
+export const PRICING_HUB_FAQS: FaqItem[] = [
+  {
+    question: "Are all PixelCraftStudios prices listed in USD for international clients?",
+    answer:
+      "Yes. Every package — starting with our $19 USD Starter Website — is transparently priced in US Dollars (USD) with no geographic markups, whether you are in the United States, United Kingdom, Canada, Australia, Europe, or Asia-Pacific.",
+  },
+  {
+    question: "What is the difference between the $19 Starter and $249 Premium website packages?",
+    answer:
+      "The $19 Starter package is a one-time, fast-turnaround custom website with up to 3 pages, core on-page SEO, mobile responsiveness, contact form, and unlimited revisions — ideal for getting online fast. The $249 Premium package is a full growth platform with unlimited pages, advanced SEO + blog setup, Google Maps & local/global SEO setup, lead-capture conversion optimization, and 30 days of post-launch support.",
+  },
+  {
+    question: "Do SEO or Digital Marketing plans require a 12-month contract?",
+    answer:
+      "No. Both our SEO plans (starting at $149/month) and Digital Marketing plans (starting at $199/month) are transparent month-to-month plans with zero long-term lock-ins.",
+  },
+  {
+    question: "Can I bundle a website with SEO or digital marketing?",
+    answer:
+      "Yes. Many clients launch with our $19 Starter or $249 Premium website and immediately pair it with Local or Growth SEO ($149–$299/mo) so their brand ranks faster on Google. Mention multiple services on our contact page for a unified roadmap.",
+  },
+  {
+    question: "How do I get started with the $19 Starter website today?",
+    answer:
+      "Click 'Start for $19' on any Starter card or visit our contact page with the Starter plan selected. Share your business name, industry, and 3 desired pages — we reply within 24 hours and deliver your initial custom preview within 2–3 business days.",
   },
 ];

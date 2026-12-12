@@ -18,7 +18,8 @@ Copy `.env.example` to `.env.local` and configure in Vercel Project Settings:
 ```bash
 NEXT_PUBLIC_SITE_URL=https://pixelcraftstudios.online
 NEXT_PUBLIC_GA_ID=G-QQPMQE9PFB
-WEB3FORMS_ACCESS_KEY=your_web3forms_access_key_here
+NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key_here
+NEXT_PUBLIC_HCAPTCHA_SITEKEY=50b2fe65-b00b-4b9e-ad62-3ba471098be2
 ```
 
 ## Scripts

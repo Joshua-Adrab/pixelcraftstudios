@@ -296,11 +296,11 @@ export default function DigitalMarketingPage() {
         items={[
           {
             icon: "🌐",
-            title: "Custom Website Design",
+            title: "$19 Starter Custom Website",
             description:
-              "Your ad traffic lands on your website — make sure it converts. Our custom website design turns visitors into leads from the first click.",
-            href: "/",
-            ctaLabel: "Explore web design →",
+              "Your ad traffic lands on your website — make sure it converts. Launch a fast, custom-coded 3-page website from $19 USD one-time.",
+            href: "/affordable-website-design",
+            ctaLabel: "See $19 Starter package →",
           },
           {
             icon: "🔍",

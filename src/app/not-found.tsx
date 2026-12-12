@@ -88,6 +88,8 @@ export default function NotFoundPage() {
         <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", justifyContent: "center" }}>
           {[
             { label: "Website Design", href: "/" },
+            { label: "$19 Starter Website", href: "/affordable-website-design" },
+            { label: "Pricing", href: "/pricing" },
             { label: "Global SEO", href: "/seo-service" },
             { label: "Digital Marketing", href: "/digital-marketing" },
             { label: "Mobile Apps", href: "/mobile-app-development" },

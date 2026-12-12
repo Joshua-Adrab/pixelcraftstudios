@@ -106,7 +106,11 @@ export default function PrivacyPolicyPage() {
           <ul>
             <li>
               <strong>Web3Forms</strong> — securely processes and delivers
-              contact form submissions forwarded from our server API.
+              contact form submissions to our team inbox.
+            </li>
+            <li>
+              <strong>hCaptcha (Intuition Machines)</strong> — privacy-focused
+              bot and spam verification on our consultation form.
             </li>
             <li>
               <strong>Google Analytics (GA4)</strong> — anonymized global traffic

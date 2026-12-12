@@ -51,6 +51,59 @@ export function HomeHeroVisual() {
   );
 }
 
+export function StarterHeroVisual() {
+  return (
+    <div className="hero-visual" aria-hidden="true">
+      <div className="hm-glow" />
+      <div className="hm-browser">
+        <div className="hm-bar">
+          <div className="hm-dot" style={{ background: "#ff5f57" }} />
+          <div className="hm-dot" style={{ background: "#febc2e" }} />
+          <div className="hm-dot" style={{ background: "#28c840" }} />
+          <div className="hm-url">yourbusiness.com · 3 custom pages</div>
+        </div>
+        <div>
+          <div className="hm-site-nav">
+            <div className="hm-site-nav-logo" />
+            <div className="hm-site-nav-cta" />
+          </div>
+          <div className="hm-site-hero">
+            <div className="hm-h" />
+            <div className="hm-h hm-accent" />
+            <div className="hm-h hm-w70" />
+            <div className="hm-p" />
+            <div className="hm-p hm-w80" />
+            <div className="hm-p hm-w65" />
+            <div className="hm-btn" />
+          </div>
+          <div className="hm-cards">
+            <div className="hm-card" />
+            <div className="hm-card" />
+            <div className="hm-card" />
+          </div>
+        </div>
+      </div>
+      <div className="hm-notif-wrap">
+        <div className="hm-notif">
+          <span className="hm-notif-icon">🚀</span>
+          <div>
+            <div className="hm-notif-title">Delivered in 2–3 days</div>
+            <div className="hm-notif-sub">SEO-ready · Mobile-first</div>
+          </div>
+        </div>
+      </div>
+      <div className="hm-badge-speed">
+        <span className="hm-badge-num">$19</span>
+        <span className="hm-badge-lbl">One-Time USD</span>
+      </div>
+      <div className="hm-badge-seo">
+        <span className="hm-check">✓</span>
+        <span className="hm-seo-lbl">Zero Monthly Fees</span>
+      </div>
+    </div>
+  );
+}
+
 export function SeoHeroVisual() {
   const barHeights = ["30%", "42%", "38%", "58%", "72%", "86%", "100%"];
   return (

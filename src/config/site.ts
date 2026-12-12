@@ -5,6 +5,12 @@ export const SITE_CONFIG = {
   email: "hello@pixelcraftstudios.online",
   twitterHandle: "@PixelCraftStudios",
   gaId: process.env.NEXT_PUBLIC_GA_ID || "G-QQPMQE9PFB",
+  web3formsAccessKey:
+    process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY ||
+    "c6d0d027-e73b-47f0-9eab-e8cd62d6d0a1",
+  hcaptchaSitekey:
+    process.env.NEXT_PUBLIC_HCAPTCHA_SITEKEY ||
+    "50b2fe65-b00b-4b9e-ad62-3ba471098be2",
   locale: "en_US",
   alternateLocales: ["en_GB", "en_CA", "en_AU"],
   language: "en",

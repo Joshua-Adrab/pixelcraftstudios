@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -196,7 +198,7 @@ export default function ContactPage() {
               </h3>
               <div style={{ display: "flex", flexDirection: "column", gap: "0.65rem" }}>
                 {[
-                  "Custom Website Design",
+                  "Custom Website Design (From $19 USD)",
                   "Global & Local SEO Rankings",
                   "Social Media & Paid Ads",
                   "Mobile App Development",
@@ -227,10 +229,35 @@ export default function ContactPage() {
                   </div>
                 ))}
               </div>
+              <div style={{ marginTop: "1.5rem" }}>
+                <Link
+                  href="/affordable-website-design"
+                  style={{
+                    fontSize: "0.84rem",
+                    fontWeight: 600,
+                    color: "var(--navy)",
+                    textDecoration: "underline",
+                    textDecorationColor: "var(--gold)",
+                    textUnderlineOffset: "3px",
+                  }}
+                >
+                  Explore the $19 Starter Website Package →
+                </Link>
+              </div>
             </div>
           </div>
 
-          <ContactForm />
+          <Suspense
+            fallback={
+              <div
+                className="form-card"
+                style={{ minHeight: "540px" }}
+                aria-busy="true"
+              />
+            }
+          >
+            <ContactForm />
+          </Suspense>
         </div>
       </section>
     </>

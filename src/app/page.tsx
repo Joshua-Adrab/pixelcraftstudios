@@ -30,12 +30,13 @@ import { RelatedServicesSection } from "@/components/sections/RelatedServicesSec
 import { CtaBanner } from "@/components/sections/CtaBanner";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Custom Website Design Agency Worldwide | PixelCraftStudios",
+  title: "Custom Website Design From $19 | PixelCraftStudios",
   description:
-    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
+    "Affordable custom website design from $19 USD for small businesses worldwide. Up to 3 pages, mobile-first, SEO-ready, unlimited revisions & 2–3 day delivery.",
   path: "/",
+  ogTitle: "Custom Website Design From $19 USD | PixelCraftStudios",
   ogImageAlt:
-    "PixelCraftStudios custom website design, global SEO, and digital growth agency",
+    "PixelCraftStudios custom small business website design starting at $19 USD worldwide",
 });
 
 export default function HomePage() {
@@ -53,9 +54,9 @@ export default function HomePage() {
     buildWebSiteNode(),
     buildWebPageNode({
       path: "/",
-      name: "Custom Website Design Agency Worldwide | PixelCraftStudios",
+      name: "Custom Website Design From $19 | PixelCraftStudios",
       description:
-        "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
+        "Affordable custom website design from $19 USD for small businesses worldwide. Up to 3 pages, mobile-first, SEO-ready, unlimited revisions & 2–3 day delivery.",
       aboutId: "https://pixelcraftstudios.online/#service",
       breadcrumbs: [{ name: "Home", path: "/" }],
       faqs: HOME_FAQS,
@@ -93,31 +94,33 @@ export default function HomePage() {
         <div className="hero-bg-circle c2" aria-hidden="true" />
         <div className="hero-bg-lines" aria-hidden="true" />
         <div className="hero-inner">
-          <div className="hero-eyebrow" role="status" aria-label="Serving businesses worldwide">
+          <div className="hero-eyebrow" role="status" aria-label="Custom websites starting at 19 USD worldwide">
             <div className="eyebrow-dot" aria-hidden="true" />
-            <span className="eyebrow-text">Global Web Design Agency · Worldwide</span>
+            <span className="eyebrow-text">
+              Starter Custom Websites From $19 USD · Worldwide
+            </span>
           </div>
           <h1>
             Custom Website Design
             <br />
             for <span className="accent">Small Businesses</span>
             <br />
-            Built to Rank Globally
+            Starting at $19
           </h1>
           <p className="hero-desc">
-            Affordable, custom website design and development for small businesses
-            and startups worldwide. Core Web Vitals &amp; SEO-ready, mobile-first,
-            delivered fast — with unlimited revisions until you&apos;re 100%
-            satisfied. Trusted by clients across the US, UK, Canada, Australia,
-            Europe, and beyond.
+            Launch a fast, custom-coded, SEO-ready website for your small
+            business starting at just <strong>$19 USD one-time</strong> — up to
+            3 custom pages, mobile-first layout, contact form, 2–3 day delivery,
+            and unlimited revisions. Trusted worldwide across the US, UK,
+            Canada, Australia &amp; Europe.
           </p>
           <div className="hero-actions">
             <Link
-              href="/contact"
+              href="/contact?plan=starter-19"
               className="btn-gold"
-              aria-label="Get a free website design consultation"
+              aria-label="Claim the $19 Starter custom website package"
             >
-              Get a Free Consultation
+              Claim $19 Starter Website
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path
                   d="M2 7h10M7 2l5 5-5 5"
@@ -128,9 +131,9 @@ export default function HomePage() {
                 />
               </svg>
             </Link>
-            <a href="#pricing" className="btn-ghost">
-              See Pricing
-            </a>
+            <Link href="/affordable-website-design" className="btn-ghost">
+              See What&apos;s Inside $19 →
+            </Link>
           </div>
           <div className="hero-stats" role="list" aria-label="Key service statistics">
             <div className="hero-stat" role="listitem">
@@ -391,7 +394,11 @@ export default function HomePage() {
             and generic templates. At PixelCraftStudios,{" "}
             <strong>our custom small business website packages start at just $19 USD</strong>{" "}
             — handcrafted, SEO-optimized, globally hosted, and backed by
-            unlimited revisions. Read our full breakdown in our{" "}
+            unlimited revisions. See the complete breakdown on our{" "}
+            <Link href="/affordable-website-design">
+              $19 Starter Website Package page
+            </Link>{" "}
+            or compare options in our{" "}
             <Link href="/blog/small-business-website-cost-2026">
               2026 Small Business Website Cost Guide
             </Link>
