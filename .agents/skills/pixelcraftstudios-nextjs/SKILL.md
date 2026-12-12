@@ -184,7 +184,7 @@ Maintain the current homepage experience:
 7. Three-step development process
 8. Why choose PixelCraftStudios (Core Web Vitals visual card)
 9. Educational content section
-10. Pricing packages (`$49` Starter, `$249` Premium, Custom Enterprise)
+10. Pricing packages (`$19` Starter, `$249` Premium, Custom Enterprise)
 11. Client testimonials
 12. Frequently asked questions
 13. Related digital growth services
@@ -302,7 +302,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $49 with unlimited revisions. Free consultation.",
+    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
 
   alternates: {
     canonical: "/",
@@ -319,7 +319,7 @@ export const metadata: Metadata = {
     alternateLocale: ["en_GB", "en_CA", "en_AU"],
     title: "Custom Website Design Agency Worldwide | PixelCraftStudios",
     description:
-      "Custom website design for small businesses worldwide. Mobile-first, SEO-ready sites from $49 with unlimited revisions.",
+      "Custom website design for small businesses worldwide. Mobile-first, SEO-ready sites from $19 with unlimited revisions.",
     url: "https://pixelcraftstudios.online/",
     images: [
       {

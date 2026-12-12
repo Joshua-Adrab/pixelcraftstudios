@@ -32,7 +32,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 export const metadata: Metadata = buildPageMetadata({
   title: "Custom Website Design Agency Worldwide | PixelCraftStudios",
   description:
-    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $49 with unlimited revisions. Free consultation.",
+    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
   path: "/",
   ogImageAlt:
     "PixelCraftStudios custom website design, global SEO, and digital growth agency",
@@ -55,7 +55,7 @@ export default function HomePage() {
       path: "/",
       name: "Custom Website Design Agency Worldwide | PixelCraftStudios",
       description:
-        "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $49 with unlimited revisions. Free consultation.",
+        "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
       aboutId: "https://pixelcraftstudios.online/#service",
       breadcrumbs: [{ name: "Home", path: "/" }],
       faqs: HOME_FAQS,
@@ -66,7 +66,7 @@ export default function HomePage() {
       name: "Custom Website Design for Small Businesses Worldwide",
       serviceType: "Website Design and Development",
       description:
-        "Custom website design and development for small businesses worldwide: SEO optimized, mobile-first, Core Web Vitals ready, fast delivery, unlimited revisions. Starter package from $49 USD.",
+        "Custom website design and development for small businesses worldwide: SEO optimized, mobile-first, Core Web Vitals ready, fast delivery, unlimited revisions. Starter package from $19 USD.",
       path: "/",
       catalogName: "Small Business Website Design Packages",
       tiers: HOME_PRICING,
@@ -146,7 +146,7 @@ export default function HomePage() {
               <div className="stat-label">Revisions</div>
             </div>
             <div className="hero-stat" role="listitem">
-              <div className="stat-val">$49</div>
+              <div className="stat-val">$19</div>
               <div className="stat-label">Starting Price</div>
             </div>
           </div>
@@ -389,7 +389,7 @@ export default function HomePage() {
             $5,000–$50,000+, and DIY builders like Wix or Squarespace cost
             $200–$500/year in recurring fees while leaving you with bloated code
             and generic templates. At PixelCraftStudios,{" "}
-            <strong>our custom small business website packages start at just $49 USD</strong>{" "}
+            <strong>our custom small business website packages start at just $19 USD</strong>{" "}
             — handcrafted, SEO-optimized, globally hosted, and backed by
             unlimited revisions. Read our full breakdown in our{" "}
             <Link href="/blog/small-business-website-cost-2026">
@@ -503,7 +503,7 @@ export default function HomePage() {
             <em>Small Business Online?</em>
           </>
         }
-        description="Join 100+ small businesses that chose PixelCraftStudios for professional website design. SEO optimized, fast delivery, unlimited revisions — guaranteed from $49."
+        description="Join 100+ small businesses that chose PixelCraftStudios for professional website design. SEO optimized, fast delivery, unlimited revisions — guaranteed from $19."
         primaryLabel="Get a Free Consultation →"
         primaryHref="/contact"
         secondaryLabel="View Packages"

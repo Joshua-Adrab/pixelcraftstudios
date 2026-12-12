@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s | PixelCraftStudios",
   },
   description:
-    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $49 with unlimited revisions. Free consultation.",
+    "Custom website design for small businesses worldwide. Mobile-first, Core Web Vitals & SEO-ready sites from $19 with unlimited revisions. Free consultation.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

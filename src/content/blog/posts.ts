@@ -47,7 +47,7 @@ export const BLOG_POSTS: BlogPost[] = [
     updatedAt: "2026-12-12",
     author: "PixelCraftStudios Editorial Team",
     quickAnswer:
-      "In 2026, a small business website costs $49–$249 USD with streamlined custom studios like PixelCraftStudios, $200–$600/year on recurring DIY builders (Wix, Squarespace), $1,000–$5,000 with freelancers, or $5,000–$35,000+ at legacy agencies. The smartest investment prioritizes clean custom code, fast Core Web Vitals, and built-in technical SEO.",
+      "In 2026, a small business website costs $19–$249 USD with streamlined custom studios like PixelCraftStudios, $200–$600/year on recurring DIY builders (Wix, Squarespace), $1,000–$5,000 with freelancers, or $5,000–$35,000+ at legacy agencies. The smartest investment prioritizes clean custom code, fast Core Web Vitals, and built-in technical SEO.",
     sections: [
       {
         heading: "Side-by-Side Website Cost Comparison (2026)",
@@ -87,7 +87,7 @@ export const BLOG_POSTS: BlogPost[] = [
             {
               cells: [
                 "PixelCraftStudios",
-                "$49–$249+ one-time",
+                "$19–$249+ one-time",
                 "2–3 day concept",
                 "Server-rendered, 95+ CWV",
                 "Global SMBs & startups",
@@ -123,7 +123,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Are there hidden monthly fees with a custom website?",
         answer:
-          "With PixelCraftStudios, website design packages ($49 Starter, $249 Premium) are transparent one-time build prices. Ongoing domain registration and lightweight hosting are minimal and fully owned by you.",
+          "With PixelCraftStudios, website design packages ($19 Starter, $249 Premium) are transparent one-time build prices. Ongoing domain registration and lightweight hosting are minimal and fully owned by you.",
       },
       {
         question: "Can I upgrade a Starter website later as my business grows?",
@@ -384,7 +384,7 @@ export const BLOG_POSTS: BlogPost[] = [
               cells: ["JSON-LD & Schema Control", "Basic plugin templates only", "Full custom @graph entity control"],
             },
             {
-              cells: ["3-Year Cost", "$750–$1,800+ recurring fees", "$49–$249 one-time build + minimal hosting"],
+              cells: ["3-Year Cost", "$750–$1,800+ recurring fees", "$19–$249 one-time build + minimal hosting"],
             },
             {
               cells: ["Design Uniqueness", "Recognizable shared templates", "100% bespoke brand identity"],
@@ -394,7 +394,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedServiceHref: "/",
-    relatedServiceLabel: "See Custom Website Packages From $49",
+    relatedServiceLabel: "See Custom Website Packages From $19",
     faqs: [
       {
         question: "Can PixelCraftStudios redesign my existing Wix or Squarespace site without losing rankings?",

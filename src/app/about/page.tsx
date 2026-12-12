@@ -292,7 +292,7 @@ export default function AboutPage() {
           {[
             {
               title: "Affordable Pricing for Global Businesses",
-              body: "Websites starting at $49 USD, SEO from $149/mo, digital marketing from $199/mo, and mobile apps from $999. Transparent global pricing with no surprise retainer traps.",
+              body: "Websites starting at $19 USD, SEO from $149/mo, digital marketing from $199/mo, and mobile apps from $999. Transparent global pricing with no surprise retainer traps.",
             },
             {
               title: "Fast Turnaround — 2 to 3 Days for Website Concepts",

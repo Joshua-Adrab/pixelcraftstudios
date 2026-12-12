@@ -152,8 +152,8 @@ export const HOME_PRICING: PricingTier[] = [
   {
     name: "Starter",
     subtitle: "Perfect for new small businesses",
-    priceDisplay: "49",
-    priceNumeric: "49",
+    priceDisplay: "19",
+    priceNumeric: "19",
     billingCycle: "once",
     schemaDescription:
       "Custom website up to 3 pages, SEO optimized, mobile-friendly, unlimited revisions, 2–3 day fast delivery",
@@ -246,12 +246,12 @@ export const HOME_FAQS: FaqItem[] = [
   {
     question: "What is the best website design service for small businesses?",
     answer:
-      "The best small business website design service combines custom design (not templates), SEO optimization, mobile responsiveness, and ongoing support — all at an affordable price. PixelCraftStudios offers all of this starting at $49, with unlimited revisions and fast 2–3 day delivery, making it one of the most trusted choices for small business owners worldwide.",
+      "The best small business website design service combines custom design (not templates), SEO optimization, mobile responsiveness, and ongoing support — all at an affordable price. PixelCraftStudios offers all of this starting at $19, with unlimited revisions and fast 2–3 day delivery, making it one of the most trusted choices for small business owners worldwide.",
   },
   {
     question: "How much does a small business website cost?",
     answer:
-      "Our small business website packages start at $49 for the Starter plan (up to 3 custom pages, SEO optimized, mobile-friendly, unlimited revisions) and $249 for the Premium plan (unlimited pages, blog, local SEO, lead generation setup, 30-day support). Enterprise pricing is custom — message us for a free quote based on your specific needs.",
+      "Our small business website packages start at $19 for the Starter plan (up to 3 custom pages, SEO optimized, mobile-friendly, unlimited revisions) and $249 for the Premium plan (unlimited pages, blog, local SEO, lead generation setup, 30-day support). Enterprise pricing is custom — message us for a free quote based on your specific needs.",
   },
   {
     question: "How long does it take to build a small business website?",

@@ -36,7 +36,7 @@ Use this verified ground-truth reference when migrating `pixelcraftstudios.onlin
 
 | Live Canonical URL | Source File | Page Role |
 | :--- | :--- | :--- |
-| `https://pixelcraftstudios.online/` | `index.html` | Custom Website Design (`$49` / `$249` / Custom) |
+| `https://pixelcraftstudios.online/` | `index.html` | Custom Website Design (`$19` / `$249` / Custom) |
 | `https://pixelcraftstudios.online/seo-service` | `seo-service.html` | Global & Local SEO (`$149/mo` / `$299/mo` / Custom) |
 | `https://pixelcraftstudios.online/digital-marketing` | `digital-marketing.html` | Digital Marketing (`$199/mo` / `$449/mo` / Custom) |
 | `https://pixelcraftstudios.online/mobile-app-development` | `mobile-app-development.html` | iOS & Android Mobile Apps (`$999` / `$2,499` / Custom) |
